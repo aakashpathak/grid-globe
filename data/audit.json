@@ -1,0 +1,1064 @@
+{
+ "meta": {
+  "records": 46,
+  "mw": 6340.2,
+  "threshold_km": 20
+ },
+ "records": [
+  {
+   "id": 68287,
+   "name": "Eagle Eye Solar and Storage",
+   "mw": 800.0,
+   "sheet": "Planned",
+   "status": "L",
+   "listed": "La Paz, AZ",
+   "pinIn": "Maricopa AZ",
+   "kmOutside": 42.0,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Developer: 2 mi N of Wenden, La Paz Co. (BrightNight; La Paz P&Z deck May 2026)",
+   "pin": [
+    33.727,
+    -112.881
+   ],
+   "target": [
+    33.7294,
+    -113.9815
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 102.0
+  },
+  {
+   "id": 68298,
+   "name": "THREE SISTERS Solar Generation and BESS",
+   "mw": 600.0,
+   "sheet": "Planned",
+   "status": "L",
+   "listed": "Pinal, AZ",
+   "pinIn": "Cochise AZ",
+   "kmOutside": 78.0,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Cochise Co. (BrightNight; AZ CC docket L-21220A-23-0019; Cochise SU 23-17)",
+   "pin": [
+    32.05373,
+    -109.823
+   ],
+   "target": [
+    32.9044,
+    -111.3448
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 171.3
+  },
+  {
+   "id": 67982,
+   "name": "Athens Solar I (Hybrid)",
+   "mw": 500.0,
+   "sheet": "Planned",
+   "status": "P",
+   "listed": "Placer, CA",
+   "pinIn": "Ocean",
+   "kmOutside": 329.1,
+   "type": "pin",
+   "wrong": "Pin (ocean); county unverified",
+   "evidence": "No public site record found",
+   "pin": [
+    35.75489,
+    -121.4071
+   ],
+   "target": [
+    39.0634,
+    -120.7177
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 372.2
+  },
+  {
+   "id": 68296,
+   "name": "Mullin Creek #1 Generating Station",
+   "mw": 489.7,
+   "sheet": "Planned",
+   "status": "T",
+   "listed": "Nodaway, MO",
+   "pinIn": "Reno KS",
+   "kmOutside": 344.8,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Nodaway Co. MO, ~40.224,-94.873 (MO PSC EA-2025-0075; MDNR permit); EIA pin is in Reno Co. KS",
+   "pin": [
+    38.00595,
+    -97.92166
+   ],
+   "target": [
+    40.224,
+    -94.873
+   ],
+   "targetBasis": "site coordinate from public record",
+   "distKm": 360.7
+  },
+  {
+   "id": 64670,
+   "name": "Big Creek Solar LLC",
+   "mw": 400.0,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Lee, AR",
+   "pinIn": "Kern CA",
+   "kmOutside": 2450.8,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Lee Co. AR (Longroad); pin is near Edwards AFB, CA",
+   "pin": [
+    34.8704,
+    -117.9656
+   ],
+   "target": [
+    34.7805,
+    -90.7808
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 2479.2
+  },
+  {
+   "id": 66896,
+   "name": "Lupinus Solar 2, LLC",
+   "mw": 366.9,
+   "sheet": "Planned",
+   "status": "P",
+   "listed": "Franklin, TX",
+   "pinIn": "Montgomery TX",
+   "kmOutside": 294.8,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Franklin Co. TX (Sunraycer; PUCT 54974)",
+   "pin": [
+    30.30338,
+    -95.25692
+   ],
+   "target": [
+    33.1755,
+    -95.2184
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 318.5
+  },
+  {
+   "id": 68876,
+   "name": "Okolona Solar",
+   "mw": 290.0,
+   "sheet": "Planned",
+   "status": "L/T",
+   "listed": "Henderson, MS (no such county)",
+   "pinIn": "Henderson KY",
+   "kmOutside": null,
+   "type": "both",
+   "wrong": "Both",
+   "evidence": "Chickasaw Co. MS (MS PSC 2024-UA-39; TVA FONSI)",
+   "pin": [
+    37.693,
+    -87.549
+   ],
+   "target": [
+    33.9208,
+    -88.9479
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 437.2
+  },
+  {
+   "id": 70407,
+   "name": "Roy Solar",
+   "mw": 258.0,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Stephens, OK",
+   "pinIn": "Johnston OK",
+   "kmOutside": 72.1,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Johnston Co. OK (NextEra project page)",
+   "pin": [
+    34.30992,
+    -96.77935
+   ],
+   "target": [
+    34.4856,
+    -97.8515
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 100.5
+  },
+  {
+   "id": 69892,
+   "name": "Oak Valley Solar",
+   "mw": 251.3,
+   "sheet": "Planned",
+   "status": "P",
+   "listed": "Ellis, TX",
+   "pinIn": "Navarro TX",
+   "kmOutside": 24.7,
+   "type": "county",
+   "wrong": "County (likely)",
+   "evidence": "ERCOT queue 28INR0335 lists Navarro",
+   "pin": [
+    32.01295,
+    -96.49974
+   ],
+   "target": [
+    32.3484,
+    -96.7947
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 46.4
+  },
+  {
+   "id": 70178,
+   "name": "Cobalt",
+   "mw": 250.0,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Riverside, CA",
+   "pinIn": "Ocean",
+   "kmOutside": 56.6,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "~33.567,-114.835 (Sentinel-2); RWQCB R7-2024-0042",
+   "pin": [
+    33.571,
+    -118.1789
+   ],
+   "target": [
+    33.56734,
+    -114.83461
+   ],
+   "targetBasis": "Sentinel-2 array centroid (RWQCB order R7-2024-0042 site 1.6 km away)",
+   "distKm": 310.5
+  },
+  {
+   "id": 66895,
+   "name": "Lupinus Solar 1, LLC",
+   "mw": 248.0,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Franklin, TX",
+   "pinIn": "Montgomery TX",
+   "kmOutside": 294.8,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Franklin Co. TX (Sunraycer; PUCT 54974)",
+   "pin": [
+    30.30338,
+    -95.25692
+   ],
+   "target": [
+    33.1755,
+    -95.2184
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 318.5
+  },
+  {
+   "id": 68080,
+   "name": "Marcos PV and BESS",
+   "mw": 231.8,
+   "sheet": "Planned",
+   "status": "L",
+   "listed": "Victoria, TX",
+   "pinIn": "Karnes TX",
+   "kmOutside": 39.7,
+   "type": "pin",
+   "wrong": "Pin (likely)",
+   "evidence": "ERCOT queue 27INR0170 listed under Victoria Co.; site not published",
+   "pin": [
+    28.90498,
+    -97.71017
+   ],
+   "target": [
+    28.7964,
+    -96.9715
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 73.1
+  },
+  {
+   "id": 71050,
+   "name": "Dry Creek Solar II",
+   "mw": 201.3,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Henderson, TX",
+   "pinIn": "Rusk TX",
+   "kmOutside": 64.0,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "ERCOT queue 27INR0488 lists Rusk",
+   "pin": [
+    32.19966,
+    -94.76277
+   ],
+   "target": [
+    32.2119,
+    -95.8536
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 102.9
+  },
+  {
+   "id": 68299,
+   "name": "Tualatin Battery Energy Storage System",
+   "mw": 200.0,
+   "sheet": "Planned",
+   "status": "L",
+   "listed": "Washington, OR",
+   "pinIn": "Clackamas OR",
+   "kmOutside": 69.1,
+   "type": "pin",
+   "wrong": "Pin (placeholder 45.0,-122.0)",
+   "evidence": "Washington Co. near Sherwood (Wash. Co. casefile L2400314-SU/D; OPB)",
+   "pin": [
+    45.0,
+    -122.0
+   ],
+   "target": [
+    45.5601,
+    -123.0984
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 106.3
+  },
+  {
+   "id": 69776,
+   "name": "Deckerville Solar Park",
+   "mw": 200.0,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Sanilac, MI",
+   "pinIn": "Ocean",
+   "kmOutside": 96.2,
+   "type": "pin",
+   "wrong": "Pin (lat 44.55 vs ~43.5)",
+   "evidence": "Marion & Wheatland Twps, Sanilac Co. (MPSC U-21285)",
+   "pin": [
+    44.5521,
+    -82.7649
+   ],
+   "target": [
+    43.4236,
+    -82.8203
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 125.5
+  },
+  {
+   "id": 70341,
+   "name": "Thunder Wolf II, LLC",
+   "mw": 200.0,
+   "sheet": "Planned",
+   "status": "T",
+   "listed": "Pueblo, CO",
+   "pinIn": "El Paso CO",
+   "kmOutside": 47.3,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Pueblo Co. (Pueblo BOCC 1041 permit SLI-22-6, 41901 Bush Rd)",
+   "pin": [
+    38.94808,
+    -104.2357
+   ],
+   "target": [
+    38.1735,
+    -104.5127
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 89.3
+  },
+  {
+   "id": 67661,
+   "name": "Oxbow Hill",
+   "mw": 140.0,
+   "sheet": "Planned",
+   "status": "L",
+   "listed": "Niagara, NY",
+   "pinIn": "Madison NY",
+   "kmOutside": 222.8,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Town of Fenner, Madison Co. (ORES 23-02998)",
+   "pin": [
+    42.9711,
+    -75.73553
+   ],
+   "target": [
+    43.2001,
+    -78.7452
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 246.4
+  },
+  {
+   "id": 65338,
+   "name": "Union Ridge Solar",
+   "mw": 108.0,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Montgomery, OH",
+   "pinIn": "Licking OH",
+   "kmOutside": 121.1,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Harrison Twp, Licking Co. (OPSB 20-1757-EL-BGN)",
+   "pin": [
+    39.98413,
+    -82.6413
+   ],
+   "target": [
+    39.7547,
+    -84.2907
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 143.4
+  },
+  {
+   "id": 67325,
+   "name": "Riverside Solar LLC",
+   "mw": 100.0,
+   "sheet": "Planned",
+   "status": "P",
+   "listed": "St Lawrence, NY",
+   "pinIn": "Jefferson NY",
+   "kmOutside": 42.9,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Towns of Lyme & Brownville, Jefferson Co. (ORES 21-00752)",
+   "pin": [
+    44.06585,
+    -76.1222
+   ],
+   "target": [
+    44.4964,
+    -75.0691
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 96.7
+  },
+  {
+   "id": 60467,
+   "name": "Red Rock",
+   "mw": 84.9,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Maricopa, AZ",
+   "pinIn": "Pinal AZ",
+   "kmOutside": 77.6,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "USPVDB polygon 0.6 km from pin, Pinal",
+   "pin": [
+    32.55103,
+    -111.2892
+   ],
+   "target": [
+    33.349,
+    -112.4915
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 143.1
+  },
+  {
+   "id": 68028,
+   "name": "Delta Solar Plant",
+   "mw": 80.0,
+   "sheet": "Planned",
+   "status": "?",
+   "listed": "Bolivar, LA (no such parish)",
+   "pinIn": "Bolivar MS",
+   "kmOutside": null,
+   "type": "unresolved",
+   "wrong": "Unresolved (state field?)",
+   "evidence": "Not checked",
+   "pin": [
+    33.79401,
+    -90.71392
+   ],
+   "target": null,
+   "targetBasis": null,
+   "distKm": null
+  },
+  {
+   "id": 67563,
+   "name": "Ratcliff Solar Park",
+   "mw": 78.8,
+   "sheet": "Planned",
+   "status": "T",
+   "listed": "Freestone, TX",
+   "pinIn": "Waller TX",
+   "kmOutside": 138.6,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Freestone Co. (county abatement; ERCOT 24INR0289); pin is in Waller",
+   "pin": [
+    30.21706,
+    -95.81602
+   ],
+   "target": [
+    31.7049,
+    -96.1491
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 168.0
+  },
+  {
+   "id": 68833,
+   "name": "Hardwood Hammock",
+   "mw": 74.5,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Walton, FL",
+   "pinIn": "DeSoto FL",
+   "kmOutside": 528.5,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Walton Co. (FPL Ten-Year Site Plan; Walton TRC MIN24-000025); pin is in DeSoto",
+   "pin": [
+    27.28266,
+    -81.77522
+   ],
+   "target": [
+    30.6436,
+    -86.1697
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 567.6
+  },
+  {
+   "id": 62262,
+   "name": "Rolling Upland Wind Farm LLC",
+   "mw": 71.4,
+   "sheet": "Planned",
+   "status": "P",
+   "listed": "Madison, NY",
+   "pinIn": "Otsego NY",
+   "kmOutside": 24.4,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Madison & Oneida Cos. (EDPR; DPS 24-03047); pin is in Otsego",
+   "pin": [
+    42.52461,
+    -75.27744
+   ],
+   "target": [
+    42.9128,
+    -75.6696
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 53.8
+  },
+  {
+   "id": 57318,
+   "name": "Poseidon Solar, LLC",
+   "mw": 20.0,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "GILA, AZ",
+   "pinIn": "Pinal AZ",
+   "kmOutside": 55.3,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "USPVDB polygon 0.3 km from pin, Pinal",
+   "pin": [
+    33.1606,
+    -111.484
+   ],
+   "target": [
+    33.7997,
+    -110.8116
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 94.5
+  },
+  {
+   "id": 70597,
+   "name": "Abes Run Solar",
+   "mw": 20.0,
+   "sheet": "Planned",
+   "status": "TS",
+   "listed": "Clearfield, PA",
+   "pinIn": "Bristol MA",
+   "kmOutside": 583.8,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "41.0145,-78.3587 Clearfield Co. (PJM WMPA, FERC ER26-3069); pin in Bristol Co. MA",
+   "pin": [
+    41.646,
+    -71.086
+   ],
+   "target": [
+    41.0145,
+    -78.3587
+   ],
+   "targetBasis": "site coordinate from public record",
+   "distKm": 612.7
+  },
+  {
+   "id": 70409,
+   "name": "Hera Solar",
+   "mw": 13.3,
+   "sheet": "Planned",
+   "status": "L",
+   "listed": "Tazewell, VA",
+   "pinIn": "Watauga NC",
+   "kmOutside": 86.5,
+   "type": "pin",
+   "wrong": "Pin (lat 36.17 vs 37.17)",
+   "evidence": "37.1721,-81.5036 Tazewell (VA DEQ RE0000328)",
+   "pin": [
+    36.16714,
+    -81.50336
+   ],
+   "target": [
+    37.1721,
+    -81.5036
+   ],
+   "targetBasis": "site coordinate from public record",
+   "distKm": 111.5
+  },
+  {
+   "id": 64424,
+   "name": "TX8 Worsham",
+   "mw": 9.9,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Pecos, TX",
+   "pinIn": "Reeves TX",
+   "kmOutside": 23.2,
+   "type": "unresolved",
+   "wrong": "Unresolved",
+   "evidence": "Pin is in Reeves Co. near Pecos city; no site record found",
+   "pin": [
+    31.35658,
+    -103.3365
+   ],
+   "target": [
+    30.781,
+    -102.7235
+   ],
+   "targetBasis": "centroid of listed county (unverified)",
+   "distKm": 86.6
+  },
+  {
+   "id": 62401,
+   "name": "Allegheny L&D2 Hydroelectric Project",
+   "mw": 9.0,
+   "sheet": "Planned",
+   "status": "P",
+   "listed": "Allegheny, PA",
+   "pinIn": "Butler PA",
+   "kmOutside": 24.6,
+   "type": "pin",
+   "wrong": "Pin (likely)",
+   "evidence": "Allegheny L&D2 is on the Allegheny River in Allegheny Co.; pin is in Butler",
+   "pin": [
+    40.89444,
+    -79.91361
+   ],
+   "target": [
+    40.4688,
+    -79.9813
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 47.6
+  },
+  {
+   "id": 70936,
+   "name": "IL - Bobcat - SMC",
+   "mw": 5.0,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Sangamon, IL",
+   "pinIn": "Tallahatchie MS",
+   "kmOutside": 623.7,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Listed Sangamon IL; pin in Mississippi",
+   "pin": [
+    33.90183,
+    -89.98651
+   ],
+   "target": [
+    39.7582,
+    -89.6589
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 650.6
+  },
+  {
+   "id": 68187,
+   "name": "Baxter Jayuya",
+   "mw": 4.8,
+   "sheet": "Operating_PR",
+   "status": "OP",
+   "listed": "San Juan, PR",
+   "pinIn": "Jayuya PR",
+   "kmOutside": 54.7,
+   "type": "unresolved",
+   "wrong": "Not rechecked",
+   "evidence": "Pin 18.21607,-66.5998; name suggests Jayuya, so county label likely wrong",
+   "pin": [
+    18.21607,
+    -66.5998
+   ],
+   "target": [
+    18.387,
+    -66.0608
+   ],
+   "targetBasis": "centroid of listed county (unverified)",
+   "distKm": 60.0
+  },
+  {
+   "id": 6338,
+   "name": "St Marys IC",
+   "mw": 4.6,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Bethel, AK",
+   "pinIn": "Kusilvak AK",
+   "kmOutside": 64.3,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "St. Mary's is in Kusilvak CA; pin 4.0 km from town (Census Gazetteer)",
+   "pin": [
+    62.05152,
+    -163.1726
+   ],
+   "target": [
+    60.9467,
+    -159.52
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 230.2
+  },
+  {
+   "id": 66134,
+   "name": "Manati Medical Center",
+   "mw": 3.8,
+   "sheet": "Operating_PR",
+   "status": "OP",
+   "listed": "San Juan, PR",
+   "pinIn": "Naranjito PR",
+   "kmOutside": 21.7,
+   "type": "unresolved",
+   "wrong": "Not rechecked",
+   "evidence": "Pin 18.2604,-66.2855; near 20 km threshold",
+   "pin": [
+    18.2604,
+    -66.2855
+   ],
+   "target": [
+    18.387,
+    -66.0608
+   ],
+   "targetBasis": "centroid of listed county (unverified)",
+   "distKm": 27.6
+  },
+  {
+   "id": 70079,
+   "name": "Buckingham - PA 0151 (Crea)",
+   "mw": 3.0,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Wayne, PA",
+   "pinIn": "McKean PA",
+   "kmOutside": 244.2,
+   "type": "unresolved",
+   "wrong": "Unresolved",
+   "evidence": "Pin in McKean Co.; no site record found",
+   "pin": [
+    41.86605,
+    -78.42275
+   ],
+   "target": [
+    41.6487,
+    -75.3033
+   ],
+   "targetBasis": "centroid of listed county (unverified)",
+   "distKm": 260.5
+  },
+  {
+   "id": 70166,
+   "name": "Unity - PA 0385 (Soccerhound)",
+   "mw": 3.0,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Clearfield, PA",
+   "pinIn": "Westmoreland PA",
+   "kmOutside": 70.5,
+   "type": "county",
+   "wrong": "County (likely)",
+   "evidence": "Name says Unity; Unity Twp is in Westmoreland, where pin sits",
+   "pin": [
+    40.25174,
+    -79.35354
+   ],
+   "target": [
+    41.0,
+    -78.4742
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 111.5
+  },
+  {
+   "id": 70519,
+   "name": "Rangeley",
+   "mw": 3.0,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Franklin, ME",
+   "pinIn": "Ocean",
+   "kmOutside": 387.8,
+   "type": "pin",
+   "wrong": "Pin (lat 40.98 vs 44.97)",
+   "evidence": "Rangeley, Franklin Co. ME (Census Gazetteer); pin is offshore MA",
+   "pin": [
+    40.98102,
+    -70.6517
+   ],
+   "target": [
+    44.974,
+    -70.444
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 443.9
+  },
+  {
+   "id": 6319,
+   "name": "Hooper Bay",
+   "mw": 2.2,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Bethel, AK",
+   "pinIn": "Kusilvak AK",
+   "kmOutside": 121.4,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Hooper Bay is in Kusilvak CA; pin 2.5 km from town",
+   "pin": [
+    61.53086,
+    -166.1019
+   ],
+   "target": [
+    60.9467,
+    -159.52
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 359.2
+  },
+  {
+   "id": 69013,
+   "name": "CTGB Maloney and Webster",
+   "mw": 2.0,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Tolland, CT",
+   "pinIn": "Naugatuck Valley CT, New Haven CT",
+   "kmOutside": 41.2,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "USPVDB polygon 0.7 km from pin, New Haven",
+   "pin": [
+    41.51775,
+    -72.89777
+   ],
+   "target": [
+    41.855,
+    -72.3365
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 59.9
+  },
+  {
+   "id": 70421,
+   "name": "IL -ForeFront CS (Brimfield 1 2) - Brimf",
+   "mw": 2.0,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Boone, IL",
+   "pinIn": "Peoria IL",
+   "kmOutside": 167.6,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Pin 2.4 km from Brimfield village, Peoria Co.",
+   "pin": [
+    40.83002,
+    -89.90741
+   ],
+   "target": [
+    42.3231,
+    -88.8234
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 188.9
+  },
+  {
+   "id": 70557,
+   "name": "AmericoldCA - Plainville, CT",
+   "mw": 2.0,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Hartford, CT",
+   "pinIn": "Santa Clara CA",
+   "kmOutside": 4171.1,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "Name says Plainville CT; pin in Santa Clara CA",
+   "pin": [
+    37.42993,
+    -121.9258
+   ],
+   "target": [
+    41.8064,
+    -72.7329
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 4194.2
+  },
+  {
+   "id": 6311,
+   "name": "Chevak",
+   "mw": 1.8,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Bethel, AK",
+   "pinIn": "Kusilvak AK",
+   "kmOutside": 71.8,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Chevak is in Kusilvak CA; pin 0.5 km from town",
+   "pin": [
+    61.5253,
+    -165.5902
+   ],
+   "target": [
+    60.9467,
+    -159.52
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 332.2
+  },
+  {
+   "id": 65707,
+   "name": "POM Beverage Solar",
+   "mw": 1.8,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Fresno, CA",
+   "pinIn": "Tulare CA",
+   "kmOutside": 20.4,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "USPVDB polygon 36 km away, Fresno Co.",
+   "pin": [
+    36.39026,
+    -119.3579
+   ],
+   "target": [
+    36.7582,
+    -119.6493
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 48.4
+  },
+  {
+   "id": 65706,
+   "name": "POM Juice Solar",
+   "mw": 1.5,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Fresno, CA",
+   "pinIn": "Tulare CA",
+   "kmOutside": 20.2,
+   "type": "pin",
+   "wrong": "Pin",
+   "evidence": "USPVDB polygon 36 km away, Fresno Co.",
+   "pin": [
+    36.39248,
+    -119.3511
+   ],
+   "target": [
+    36.7582,
+    -119.6493
+   ],
+   "targetBasis": "centroid of listed county (approximate)",
+   "distKm": 48.6
+  },
+  {
+   "id": 61685,
+   "name": "Slana Generating Station",
+   "mw": 1.2,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Southeast Fairbanks, AK",
+   "pinIn": "Copper River AK",
+   "kmOutside": 22.3,
+   "type": "county",
+   "wrong": "County (likely)",
+   "evidence": "Pin 7 km from Slana CDP, Copper River CA",
+   "pin": [
+    62.59276,
+    -143.5889
+   ],
+   "target": [
+    63.8762,
+    -143.213
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 144.3
+  },
+  {
+   "id": 70167,
+   "name": "Latrobe - PA 0408 (Soccerhound B)",
+   "mw": 1.0,
+   "sheet": "Planned",
+   "status": "U",
+   "listed": "Clearfield, PA",
+   "pinIn": "Westmoreland PA",
+   "kmOutside": 70.5,
+   "type": "county",
+   "wrong": "County (likely)",
+   "evidence": "Pin 7 km from Latrobe, Westmoreland Co.",
+   "pin": [
+    40.25174,
+    -79.35354
+   ],
+   "target": [
+    41.0,
+    -78.4742
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 111.5
+  },
+  {
+   "id": 6329,
+   "name": "Mountain Village",
+   "mw": 0.7,
+   "sheet": "Operating",
+   "status": "OP",
+   "listed": "Bethel, AK",
+   "pinIn": "Kusilvak AK",
+   "kmOutside": 68.8,
+   "type": "county",
+   "wrong": "County",
+   "evidence": "Mountain Village is in Kusilvak CA; pin 1.9 km from town",
+   "pin": [
+    62.08557,
+    -163.7291
+   ],
+   "target": [
+    60.9467,
+    -159.52
+   ],
+   "targetBasis": "centroid of the county EIA lists (pin looks right)",
+   "distKm": 257.4
+  }
+ ]
+}
